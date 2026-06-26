@@ -1,0 +1,7 @@
+A barra inferior (tabBar) deve ter:
+Cor de fundo: Azul institucional
+Ícones ativos: brancos
+Ícones inativos: cinza claro
+Somente ícones (sem texto)
+Tamanho dos ícones: 28px
+
